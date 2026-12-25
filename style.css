@@ -1,0 +1,250 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=TikTok+Sans:opsz,wght@12..36,300..900&display=swap');
+body{
+    margin : 0;
+    font-family:"Manrope", sans-serif ;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    border-bottom: 2px  solid #E5E7EB ;
+}
+.logo img{
+    height: 40px;
+}
+.nav-links{
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;  
+}
+.nav-links a{
+    color: #475569;
+    text-decoration: none;
+    font-weight: 600;
+}
+.nav-links a:hover{
+    color :#4F46E5
+}
+.nav-links a.active{
+    color: #4F46E5;
+}
+.nav-actions{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin: 0;
+    padding: 0;  
+}
+.login, .btn{
+    text-decoration: none;
+    font-weight: 600;
+}
+.login{
+    color: #172554;
+}
+.btn{
+    background-color: #4F46E5;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 6px;
+}
+.hero{
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding: 60px 45px;
+    background-color: #F8FAFC
+}
+.hero-text{
+    flex: 1;
+}
+.hero-image{
+    flex: 1;
+}
+.hero-image img{
+    width: 100%;
+}
+.badge{
+    color: #4F46E5;
+    background-color: #EEF2FF;
+    border: 1px solid #C7D2FE;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 700;
+}
+.hero h1{
+    font-size : 64px;
+    font-weight: 800;
+    line-height: 1.1;
+    color: #172554;
+    margin: 24px 0px 0px;
+}
+.hero h1 span{
+    color: #4F46E5;
+}
+.hero p{
+    font-size: 20px;
+    line-height: 1.7;
+    color: #475569;
+    max-width: 520px;
+}
+.hero-buttons{
+    display: flex;
+    gap: 12px;
+    margin-top: 30px;
+}
+.hero-buttons a{
+text-decoration: none;
+font-weight: 600;
+padding: 14px 24px;
+border-radius: 6px;
+}
+.get-started{
+    background-color: #4F46E5;
+    color: white;
+}
+.learn-more{
+    background-color: white;
+    color: #172554;
+    border: 1px solid #CBD5E1;
+}
+.features, .steps{
+    text-align: center;
+    padding: 60px 45px;
+}
+.features > span, .steps>span	{
+    color: #4F46E5;
+    font-weight: 1000;
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+.features h2, .steps h2{
+    font-size: 40px;
+    color: #172554;
+    margin: 16px 0 ;
+}
+.features > p, .steps > p{
+    max-width: 500px;
+    margin: 0 auto 40px;
+    color: #475569;
+}
+.cards{
+    display: flex;
+    gap: 24px;
+}
+.card{
+    flex: 1;
+    padding: 30px;
+    border: 1px solid #E5E7EB;
+    border-radius: 12px;
+    text-align: left;
+}
+.card h3{
+    color: #172554;
+}
+.card p{
+    color: #475569;
+    line-height: 1.6;
+}
+.icon{
+    width : 48px;
+    height: 48px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.blue{
+    background-color:#EEF2FF ;
+    color:#4F46E5 ;
+}
+.sky{
+    background-color:#f0f9ff ;
+    color:#0369a1 ;
+}
+.yellow{
+    background-color:#fefce8 ;
+    color:#92400e ;
+}
+.green{
+    background-color:#f0f9ff ;
+    color:#047857;
+}
+.steps{
+    background-color: #F8FAFC;
+}
+.step-row{
+    display: flex;
+    gap: 24px;
+}
+.step	{
+    flex: 1;
+}
+.number	{width: 56px;
+height: 56px;
+line-height: 56px;
+margin: 0 auto;
+border-radius: 50%;
+background-color: #EEF2FF;
+border: 1px solid #C7D2FE;
+color: #3730A3;
+font-weight: 700
+}
+.start{
+    background-color: #4F46E5;
+    color: white;
+    text-align: center;
+    margin: 60px 45px;
+    padding: 50px 20px;
+    border-radius: 20px;
+}
+.start h2{
+    font-size: 40px;
+    margin: 0;
+}
+.start a{
+    display: inline-block;
+    background-color: white;
+    color: #3730A3;
+    padding: 12px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+}
+.footer{
+    background-color: #172554;
+    color: white;
+    padding: 40px 45px 20px;
+}
+.footer-row{
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.footer-row > div{
+    flex: 1;
+}
+.footer-about img{
+    height: 40px;
+}
+.footer p{
+    color: #CBD5E1;
+    line-height: 1.6;
+}
+.footer a{
+    color : #CBD5E1;
+    text-decoration: none;
+    margin-right: 20px;
+}
+.copyright{
+    border-top: 1px solid #334155;
+    padding-top: 20px;
+    margin-top: 30px;
+    text-align: center;
+}
